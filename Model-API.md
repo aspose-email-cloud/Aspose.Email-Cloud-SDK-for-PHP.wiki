@@ -146,13 +146,13 @@ $number->setCategory(new EnumWithCustomOfPhoneNumberCategory("Custom", "For frie
 To save [**ContactDto**](https://github.com/aspose-email-cloud/aspose-email-cloud-php/blob/master/doc/ContactDto.md) to the storage:
 
 ```php
-        $contactFile = uniqid() . ".vcf";
-        $api->saveContactModel(
-            new SaveContactModelRequest(
-                "VCard", $contactFile,
-                new StorageModelRqOfContactDto(
-                    $contact,
-                    new StorageFolderLocation($storage, $folder))));
+$contactFile = uniqid() . ".vcf";
+$api->saveContactModel(
+    new SaveContactModelRequest(
+        "VCard", $contactFile,
+        new StorageModelRqOfContactDto(
+            $contact,
+            new StorageFolderLocation($storage, $folder))));
 ```
 
 To parse an image to [**ContactDto**](https://github.com/aspose-email-cloud/aspose-email-cloud-php/blob/master/doc/ContactDto.md):
